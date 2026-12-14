@@ -9,6 +9,8 @@
 
 ## ダウンロード
 
+紹介ページ: https://tsubasa-ito.github.io/mono/
+
 **[Mono.dmg をダウンロード](https://github.com/tsubasa-ito/mono/releases/latest/download/Mono.dmg)**
 
 - macOS 14 以降（Apple シリコン / Intel どちらも対応）
